@@ -11,6 +11,8 @@ Terminal 2: roslaunch ptam ptam.launch
 Terminal 3: roslaunch rl_nav joystick.launch
 Terminal 4: rosrun rviz rviz -d `rospack find rl_nav`/ptam.rviz
 
+Link for paper: http://robotics.iiit.ac.in/people/vignesh.prasad/SLAMSafePlanner.html
+
 Press the "start" button on the xbox joystick or publish a message of type "std_msgs/Empty" to /rl/init
 Once PTAM is initialized, give an intermediate point using the "2D Pose Estimate" button in rviz and give the goal location using "2D Nav Goal"
 
